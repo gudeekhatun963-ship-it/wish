@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f2f3f7;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* QR Code on Left Corner */
+.qr-code {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  width: 90px;
+  z-index: 10;
+}
+
+/* Main Container */
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 15px;
+}
+
+/* Image Styling */
+.main-image {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Message Box */
+.message-box {
+  margin-top: 25px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  line-height: 1.7;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.message-box h2 {
+  color: #2c3e50;
+  margin-bottom: 18px;
+}
+
+.message-box p {
+  color: #444;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.highlight {
+  font-size: 18px;
+  font-weight: bold;
+  color: #e84393;
+}
+
+.signature {
+  margin-top: 22px;
+  font-weight: bold;
+  color: #2d3436;
+}
+.qr-wrapper {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  width: 100px;
+  background: white;
+  padding: 6px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+.qr-wrapper img {
+  width: 100%;
+  display: block;
+}
